@@ -1,0 +1,200 @@
+.invitation-page {
+  min-height: 100vh;
+}
+
+.hero-section {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 800px;
+  padding: 40px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.15), rgba(255,255,255,0.05));
+  backdrop-filter: blur(15px);
+  border-radius: 30px;
+  border: 1px solid rgba(255,255,255,0.3);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.couple-names {
+  font-size: 4rem;
+  font-weight: bold;
+  margin-bottom: 30px;
+  background: linear-gradient(45deg, #FFD700, #FFF8DC, #FFD700);
+  background-size: 200% 200%;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: gradientShift 3s ease-in-out infinite;
+}
+
+@keyframes gradientShift {
+  0%, 100% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+}
+
+.wedding-date h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: #FFD700;
+}
+
+.wedding-date p {
+  font-size: 1.5rem;
+  margin-bottom: 30px;
+  color: #FFF8DC;
+}
+
+.invitation-text {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 40px;
+  font-style: italic;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.scroll-indicator {
+  margin-top: 30px;
+}
+
+.scroll-arrow {
+  font-size: 2rem;
+  margin-bottom: 10px;
+  color: #FFD700;
+}
+
+.details-section {
+  padding: 100px 0;
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+}
+
+.details-content {
+  padding: 60px;
+  text-align: center;
+  margin: 0 auto;
+  max-width: 800px;
+}
+
+.location-info h3 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: #FFD700;
+}
+
+.venue-name {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  font-weight: bold;
+}
+
+.venue-address {
+  font-size: 1.2rem;
+  margin-bottom: 30px;
+  color: #FFF8DC;
+}
+
+.map-button {
+  padding: 15px 30px;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 25px;
+  color: white;
+  font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.guest-info {
+  margin-top: 40px;
+  padding-top: 30px;
+  border-top: 1px solid rgba(255,255,255,0.3);
+}
+
+.guest-count h4 {
+  font-size: 1.5rem;
+  color: #FFD700;
+}
+
+.rsvp-section {
+  padding: 100px 0;
+  min-height: 70vh;
+  display: flex;
+  align-items: center;
+}
+
+.rsvp-choice {
+  text-align: center;
+  padding: 60px;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.rsvp-choice h3 {
+  font-size: 2.5rem;
+  margin-bottom: 50px;
+  color: #FFD700;
+}
+
+.choice-buttons {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.attend-button, .decline-button {
+  padding: 20px 40px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 25px;
+  font-weight: bold;
+  min-width: 200px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.2), rgba(255,255,255,0.1));
+  backdrop-filter: blur(10px);
+  border: 2px solid rgba(255,255,255,0.3);
+  color: white;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+.attend-button {
+  background: linear-gradient(135deg, rgba(0,255,0,0.3), rgba(0,200,0,0.2));
+  border-color: rgba(0,255,0,0.5);
+}
+
+.decline-button {
+  background: linear-gradient(135deg, rgba(255,0,0,0.3), rgba(200,0,0,0.2));
+  border-color: rgba(255,0,0,0.5);
+}
+
+@media (max-width: 768px) {
+  .couple-names {
+    font-size: 2.5rem;
+  }
+  
+  .wedding-date h2 {
+    font-size: 2rem;
+  }
+  
+  .hero-content, .details-content, .rsvp-choice {
+    padding: 30px 20px;
+    margin: 0 15px;
+  }
+  
+  .choice-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .attend-button, .decline-button {
+    width: 100%;
+    max-width: 300px;
+  }
+}

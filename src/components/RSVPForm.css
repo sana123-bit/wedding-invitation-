@@ -1,0 +1,137 @@
+.rsvp-form-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.rsvp-form {
+  padding: 50px;
+  text-align: center;
+  border-radius: 25px;
+}
+
+.rsvp-form h3 {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #FFD700;
+}
+
+.guest-form {
+  display: grid;
+  gap: 40px;
+}
+
+.guest-section {
+  padding: 30px;
+  background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(255,255,255,0.05));
+  border-radius: 20px;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.guest-section h4 {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+  color: #FFD700;
+  text-shadow: 2px 2px 4px rgba(0,0,0,0.8);
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-input, .form-textarea {
+  width: 100%;
+  padding: 15px 20px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-radius: 15px;
+  background: rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  color: white;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+}
+
+.form-input::placeholder, .form-textarea::placeholder {
+  color: rgba(255,255,255,0.7);
+}
+
+.form-input:focus, .form-textarea:focus {
+  outline: none;
+  border-color: #FFD700;
+  background: rgba(255,255,255,0.15);
+  box-shadow: 0 0 20px rgba(255,215,0,0.3);
+  transform: translateY(-2px);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 80px;
+  font-family: inherit;
+}
+
+.submit-button {
+  padding: 20px 50px;
+  font-size: 1.3rem;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #FFD700, #FFA500);
+  color: #000;
+  font-weight: bold;
+  margin-top: 30px;
+  min-width: 250px;
+  box-shadow: 0 10px 30px rgba(255,215,0,0.4);
+}
+
+.submit-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 15px 40px rgba(255,215,0,0.6);
+}
+
+.submit-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.submit-button.submitting {
+  background: linear-gradient(135deg, #ccc, #999);
+}
+
+.loading-spinner {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@media (max-width: 768px) {
+  .rsvp-form {
+    padding: 30px 20px;
+    margin: 0 15px;
+  }
+  
+  .guest-section {
+    padding: 20px;
+  }
+  
+  .rsvp-form h3 {
+    font-size: 1.5rem;
+  }
+  
+  .guest-section h4 {
+    font-size: 1.3rem;
+  }
+  
+  .form-input, .form-textarea {
+    padding: 12px 15px;
+  }
+  
+  .submit-button {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    min-width: 200px;
+  }
+}
